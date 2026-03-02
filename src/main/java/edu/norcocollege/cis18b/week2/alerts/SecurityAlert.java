@@ -4,6 +4,6 @@ public record SecurityAlert(
     String id,
     String sourceSystem,
     String severity,
-    String description, 
+    String description,
     long timestamp
-) { } 
+) {}
