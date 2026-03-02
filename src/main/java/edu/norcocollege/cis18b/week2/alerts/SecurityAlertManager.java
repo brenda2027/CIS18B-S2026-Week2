@@ -55,7 +55,7 @@ public class SecurityAlertManager {
         }
         return switch (sev.toUpperCase()) {
             case "LOW" -> "Log and monitor.";
-            case "MEDIUM" -> "Inversigate within 24 hours.";
+            case "MEDIUM" -> "Investigate within 24 hours.";
             case "HIGH" -> "Escalate to engineering.";
             case "CRITICAL" -> "Immediate incident response required.";
             default -> throw new IllegalArgumentException("Unknown severity: " + sev);
